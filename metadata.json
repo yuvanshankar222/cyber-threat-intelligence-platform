@@ -1,0 +1,6 @@
+{
+  "name": "Sentinel Grid",
+  "description": "Cyber Threat Intelligence Platform with real-time threat feed aggregation, enrichment, ML classification, risk scoring, alerting, and analyst reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
